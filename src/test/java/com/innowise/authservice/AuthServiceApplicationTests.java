@@ -1,10 +1,10 @@
-package com.innowise.userservice;
+package com.innowise.authservice;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class UserserviceApplicationTests {
+class AuthServiceApplicationTests {
 
 	@Test
 	void contextLoads() {
